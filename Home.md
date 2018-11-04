@@ -8,7 +8,7 @@ Welcome to the ohtuilmo-frontend wiki!
 
 ### How to use local frontend
 
-- Do the same as in instructions above but comment out frontend part from docker-compose.yml so docker-compose doesn't start frontend. Now start your own frontend.
+- Do the same as in instructions above but comment out frontend part from docker-compose.yml so docker-compose doesn't start frontend. Now start your own frontend and use it instead.
 
 ### How to use your own frontend/backend image instead of our master branch images that are on docker hub
 
