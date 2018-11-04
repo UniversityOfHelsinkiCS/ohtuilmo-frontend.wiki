@@ -8,14 +8,14 @@ Welcome to the ohtuilmo-frontend wiki!
 
 ### How to use local frontend
 
-- Do the same as in instructions above but comment out frontend part from docker-compose.yml so docker-compose doesn't start frontend.
-- Start your own frontend
+- Do the same as in instructions above but comment out frontend part from docker-compose.yml so docker-compose doesn't start frontend. Now start your own frontend.
 
 ### How to use your own frontend/backend image instead of our master branch images that are on docker hub
 
-- use the same docker-compose.yml as in first instructions
-- replace "ohtuprojektiilmo/ohtufront" on the row "image: ohtuprojektiilmo/ohtufront" with your own local image to use your own frontend. [Here is instructions how to make docker image](https://github.com/jexniemi/Docker-cheat-page/wiki).
-- you can do the same with backend image as well.
+- Use the same docker-compose.yml as in first instructions
+- Replace "ohtuprojektiilmo/ohtufront" with your own local frontend image. [Here is instructions how to make docker image](https://github.com/jexniemi/Docker-cheat-page/wiki).
+- You can do the same with backend image as well.
+- Run ```docker-compose up``` to start containers.
 
 ### Accessing database
 - sudo might need to be used with docker commands
