@@ -23,6 +23,6 @@ Welcome to the ohtuilmo-frontend wiki!
 - use ```docker ps``` to see name of database container
 
 1. Make sure database container is running
-2. Open new terminal or use detached mode (docker-compose -d up)
+2. Open new terminal or use detached mode when starting all containers (docker-compose -d up)
 3. ```docker exec -it containername /bin/bash``` lets you run commands inside a container
 4. Run ```psql -U postgres``` inside container and now you should be able to do sql queries
