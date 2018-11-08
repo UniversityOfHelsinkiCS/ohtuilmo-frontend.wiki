@@ -1,5 +1,7 @@
 Welcome to the ohtuilmo-frontend wiki!
 
+- sudo might need to be used with docker commands
+
 ### How to run frontend, backend and database using docker-compose
 
 - Create file ```docker-compose.yml``` and copy content from docker-compose.yml file in our shared google drive folder.
@@ -18,7 +20,6 @@ Welcome to the ohtuilmo-frontend wiki!
 - Run ```docker-compose up``` to start containers.
 
 ### Accessing database
-- sudo might need to be used with docker commands
 - use ```docker ps``` to see name of database container
 
 1. Make sure database container is running
